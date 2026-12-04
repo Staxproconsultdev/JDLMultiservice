@@ -1,0 +1,9 @@
+{
+  "name": "proxy-mtls-inter-adminflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proxy mTLS para a API do Banco Inter (AdminFlow Pro)",
+  "main": "proxy-mtls-inter.js",
+  "scripts": { "start": "node proxy-mtls-inter.js" },
+  "engines": { "node": ">=18" }
+}
